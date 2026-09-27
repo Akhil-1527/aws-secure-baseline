@@ -1,4 +1,4 @@
-# This is a reusable module — the provider is configured by the caller
+# This is a reusable module. The provider is configured by the caller
 # (see examples/complete). The module operates in the caller's region.
 
 data "aws_caller_identity" "current" {}

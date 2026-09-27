@@ -1,7 +1,7 @@
 # aws-secure-baseline
 
 A Terraform module that lays down a hardened security baseline for an AWS
-account — the controls I stand up first on any account, as code. One `terraform
+account: the controls I stand up first on any account, as code. One `terraform
 apply` gives you org-grade logging, detection, and guardrails instead of a
 click-through checklist.
 
@@ -63,7 +63,7 @@ terraform plan
 ## Notes
 
 - The CIS metric filters expect CloudTrail to be delivering to the CloudWatch
-  Logs group this module creates — that wiring is included.
+  Logs group this module creates. That wiring is included.
 - Security Hub and GuardDuty are per-region; apply in each region you operate,
   or pair with a delegated-admin setup for an organization.
 - This sets the *baseline*. Pair it with SCPs at the Organizations level (a

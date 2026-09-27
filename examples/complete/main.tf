@@ -1,4 +1,4 @@
-# Complete example — apply the secure baseline to an account.
+# Complete example: apply the secure baseline to an account.
 #
 #   cd examples/complete
 #   terraform init && terraform apply

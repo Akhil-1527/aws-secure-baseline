@@ -1,4 +1,4 @@
-# Amazon GuardDuty — continuous threat detection across the account.
+# Amazon GuardDuty: continuous threat detection across the account.
 
 resource "aws_guardduty_detector" "this" {
   count  = var.enable_guardduty ? 1 : 0
